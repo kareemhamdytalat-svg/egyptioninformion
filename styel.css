@@ -1,0 +1,60 @@
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+}
+h2 {
+    font-family: 'Courier New', Courier, monospace;
+}
+nav ul{
+    background-color: rgb(215, 177, 120);
+    border-style: solid;
+    border-color: brown;
+    border-width: 2px;
+    padding: 10px; 
+    border-radius: 10px;
+}
+nav ul li{
+    display: inline;
+    margin-right: 15px;
+    margin-left: 15px;
+    list-style-type: none;
+    color: burlywood;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+section{
+    border-top-style: solid;
+    border-top-color: darksalmon;
+    border-top-width: 2px;
+    padding-bottom: 10px;
+
+}
+article{
+    border-radius: 10px;
+    border-color: brown;
+    padding: 10px;
+}
+.madiaa{
+    width: 400px;
+    height:300px ;
+}
+.sectionspecs{
+    padding: 10px;
+    margin-top: 10px;
+
+}
+table,th,td{
+    border: 1px solid black; 
+border-collapse: collapse;
+}
+tr{
+    background-color: brown;
+
+}
+th,td{
+    vertical-align: top;
+    padding: 5px;
+    text-align: left;
+    color: aqua;
+}
